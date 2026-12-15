@@ -1,28 +1,28 @@
 {
-  "sourceCommit": "7ba6202512b2f0fca004424640b2aac8c631526a",
+  "sourceCommit": "d91df66ac0a0bfe932a59164032a08176a8a602f",
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "1.1.180",
-  "versionCode": 182,
-  "publishedAt": "2026-11-23T10:20:56.480Z",
+  "version": "1.1.181",
+  "versionCode": 183,
+  "publishedAt": "2026-12-15T14:21:14.028Z",
   "downloads": {
     "android": {
       "label": "Android phone or tablet",
-      "fileName": "GBF-Songbook-1.1.180-Android.apk",
+      "fileName": "GBF-Songbook-1.1.181-Android.apk",
       "format": "apk",
       "applicationId": "org.gbfblr.music",
       "minimumAndroid": 7,
-      "url": "https://github.com/brianthomas-ui/gbf-songbook-projector-releases/releases/download/mobile-v1.1.180/GBF-Songbook-1.1.180-Android.apk",
-      "sha256": "d0b99e0eb28323b9e011f3d4ac70c85f95d13da58cec25546e7fcf545ec42337",
-      "bytes": 15247829
+      "url": "https://github.com/brianthomas-ui/gbf-songbook-projector-releases/releases/download/mobile-v1.1.181/GBF-Songbook-1.1.181-Android.apk",
+      "sha256": "cb84f7da1c8d2cc1383fdf4f5e4beaf670085b920a33bcf178d44894af2c67c1",
+      "bytes": 15689705
     }
   },
   "webBundle": {
-    "version": "1.1.220",
-    "fileName": "GBF-Songbook-web-1.1.220.zip",
-    "url": "https://github.com/brianthomas-ui/gbf-songbook-projector-releases/releases/download/mobile-v1.1.180/GBF-Songbook-web-1.1.220.zip",
-    "sha256": "58623a866ba938d738fe18519ec3fe7b0b5c671d83894d964b59b3018d45941f",
-    "bytes": 11699190,
+    "version": "1.1.227",
+    "fileName": "GBF-Songbook-web-1.1.227.zip",
+    "url": "https://github.com/brianthomas-ui/gbf-songbook-projector-releases/releases/download/mobile-v1.1.181/GBF-Songbook-web-1.1.227.zip",
+    "sha256": "44631a9fd0a30ca26f76f9e15e17fe3ed7c2299784d2ba02b6b3d6b27d2d4281",
+    "bytes": 12127047,
     "minNativeVersionCode": 24
   },
   "ios": {
